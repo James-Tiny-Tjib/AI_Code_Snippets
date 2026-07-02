@@ -1,1 +1,5 @@
 I want to be good at machine learning
+
+7/1/26
+    - Downloaded Flash Attention 2
+    
